@@ -1,60 +1,841 @@
 <!DOCTYPE html>
-<!-- saved from url=(0021)https://tgfame.space/ -->
-<html lang="ru" class="dark" style="color-scheme: dark; --color-bg-0: rgb(0, 0, 0) !important; --color-bg-1: rgb(10, 10, 10) !important; --color-bg-2: rgb(20, 20, 20) !important; --color-bg-3: rgb(26, 26, 26) !important; --color-bg-4: rgb(36, 36, 36) !important; --color-text-0: rgb(255, 255, 255) !important; --color-text-1: rgb(224, 224, 224) !important; --color-text-2: rgb(176, 176, 176) !important; --color-text-3: rgb(128, 128, 128) !important; --color-accent-1: rgb(139, 92, 246) !important; --color-accent-2: rgb(167, 139, 250) !important; --color-accent-3: rgb(196, 181, 253) !important; --color-border: rgba(255, 255, 255, 0.08) !important; --color-border-hover: rgba(255, 255, 255, 0.12) !important;" data-theme="dark" data-headlessui-focus-visible=""><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style id="theme-styles" type="text/css">:root {
-  --color-bg-0: rgb(0, 0, 0) !important;
-  --color-bg-1: rgb(10, 10, 10) !important;
-  --color-bg-2: rgb(20, 20, 20) !important;
-  --color-bg-3: rgb(26, 26, 26) !important;
-  --color-bg-4: rgb(36, 36, 36) !important;
-  --color-text-0: rgb(255, 255, 255) !important;
-  --color-text-1: rgb(224, 224, 224) !important;
-  --color-text-2: rgb(176, 176, 176) !important;
-  --color-text-3: rgb(128, 128, 128) !important;
-  --color-accent-1: rgb(139, 92, 246) !important;
-  --color-accent-2: rgb(167, 139, 250) !important;
-  --color-accent-3: rgb(196, 181, 253) !important;
-  --color-border: rgba(255, 255, 255, 0.08) !important;
-  --color-border-hover: rgba(255, 255, 255, 0.12) !important;
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Racion App</title>
+
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{
+  --bg:#060914;
+  --black:#07111f;
+  --text:#0f172a;
+  --muted:#64748b;
+  --line:#e2e8f0;
+  --white:#fff;
+  --soft:#f8fafc;
+  --green:#22c55e;
+  --lime:#a3e635;
+  --blue:#38bdf8;
+  --purple:#a78bfa;
+  --orange:#fb923c;
+  --red:#ef4444;
+  --shadow:0 30px 90px rgba(0,0,0,.34);
+  --cardshadow:0 24px 55px rgba(15,23,42,.13);
 }
-html {
-  --color-bg-0: rgb(0, 0, 0) !important;
-  --color-bg-1: rgb(10, 10, 10) !important;
-  --color-bg-2: rgb(20, 20, 20) !important;
-  --color-bg-3: rgb(26, 26, 26) !important;
-  --color-bg-4: rgb(36, 36, 36) !important;
-  --color-text-0: rgb(255, 255, 255) !important;
-  --color-text-1: rgb(224, 224, 224) !important;
-  --color-text-2: rgb(176, 176, 176) !important;
-  --color-text-3: rgb(128, 128, 128) !important;
-  --color-accent-1: rgb(139, 92, 246) !important;
-  --color-accent-2: rgb(167, 139, 250) !important;
-  --color-accent-3: rgb(196, 181, 253) !important;
-  --color-border: rgba(255, 255, 255, 0.08) !important;
-  --color-border-hover: rgba(255, 255, 255, 0.12) !important;
-}</style>
-  
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="Fame TG - Каталог медийных личностей Telegram">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Fame TG</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 24 24&#39;%3E%3Cpath fill=&#39;%238b5cf6&#39; d=&#39;M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5&#39;/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com/">
-  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-  <link href="./Fame TG_files/css2" rel="stylesheet">
-  <script type="module" crossorigin="" src="./Fame TG_files/index-eVjs0J8a.js.Без названия"></script>
-  <link rel="modulepreload" crossorigin="" href="https://tgfame.space/assets/js/react-vendor-pIkKhCD0.js">
-  <link rel="modulepreload" crossorigin="" href="https://tgfame.space/assets/js/query-vendor-CndWLXMY.js">
-  <link rel="modulepreload" crossorigin="" href="https://tgfame.space/assets/js/store-vendor-DYBtfIxJ.js">
-  <link rel="modulepreload" crossorigin="" href="https://tgfame.space/assets/js/ui-vendor-YTsZCdu4.js">
-  <link rel="stylesheet" crossorigin="" href="./Fame TG_files/index-Chl6yoTB.css">
-<link rel="modulepreload" as="script" crossorigin="" href="https://tgfame.space/assets/js/index-IYUC5xkQ.js"></head>
-<body style="overflow: unset;">
-  <div id="root"><canvas class="fixed inset-0 pointer-events-none z-50" width="1920" height="953" style="mix-blend-mode: screen;"></canvas><header class="fixed top-0 left-0 right-0 z-40 bg-bg-1/95 backdrop-blur-md border-b border-border"><div class="max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8"><div class="flex items-center justify-between h-16 lg:h-20"><div class="flex items-center gap-8"><a class="text-2xl font-heading font-bold text-gradient-accent" href="https://tgfame.space/">Fame TG</a><a href="https://sharkvpn.site/?utm_source=fame_tg" target="_blank" rel="noopener noreferrer" class="lg:hidden"><img src="./Fame TG_files/banner.png" alt="SharkVPN" class="h-8 w-auto hover:opacity-80 transition-opacity" style="display: none;"></a><nav class="hidden lg:flex items-center gap-2"><a class="px-4 py-2 rounded-lg font-medium transition-base bg-bg-3 text-text-0" href="https://tgfame.space/">Главная</a><a class="px-4 py-2 rounded-lg font-medium transition-base text-text-2 hover:text-text-0 hover:bg-bg-2" href="https://tgfame.space/faq">FAQ</a><a class="px-4 py-2 rounded-lg font-medium transition-base text-text-2 hover:text-text-0 hover:bg-bg-2" href="https://tgfame.space/settings">Настройки</a></nav></div><div class="hidden lg:flex items-center gap-4"><a href="https://sharkvpn.site/?utm_source=fame_tg" target="_blank" rel="noopener noreferrer"><img src="./Fame TG_files/banner.png" alt="SharkVPN" class="h-10 w-auto hover:opacity-80 transition-opacity" style="display: none;"></a><button class="inline-flex items-center justify-center gap-2 font-semibold rounded-lg transition-base focus:outline-none focus:ring-2 focus:ring-accent-1 focus:ring-offset-2 focus:ring-offset-bg-0 disabled:opacity-50 disabled:cursor-not-allowed btn-primary px-4 py-2 text-base">Войти</button></div><button class="lg:hidden p-2 text-text-0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg></button></div></div></header><div class="min-h-screen pt-16 lg:pt-20"><div class="min-h-screen"><section class="relative py-16 sm:py-24 px-4 sm:px-6 lg:px-8 text-center overflow-hidden"><div class="relative z-10 max-w-5xl mx-auto space-y-8"><h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-bold text-text-0">Медийные личности Telegram</h1><p class="text-lg sm:text-xl text-text-2 max-w-2xl mx-auto">Каталог известных участников сообщества с подробной информацией</p><div class="relative w-full max-w-2xl mx-auto"><input type="text" placeholder="Поиск по имени, описанию..." class="w-full px-6 py-4 pr-14 bg-bg-2 border-2 border-border rounded-2xl text-text-0 placeholder:text-text-3 transition-base focus:border-accent-1 focus:bg-bg-3 focus:ring-4 focus:ring-accent-1/10 text-lg"><button class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-gradient-accent rounded-xl flex items-center justify-center transition-transform hover:scale-110"><svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path></svg></button></div><div class="flex flex-wrap gap-4 justify-center pt-4"><a href="https://t.me/fametgs" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 bg-bg-2 border-2 border-border rounded-xl text-text-0 font-semibold transition-base hover:bg-bg-3 hover:border-accent-1 hover:shadow-lg hover:shadow-accent-1/30 hover:-translate-y-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM16.64 8.8C16.49 10.38 15.84 14.22 15.51 15.99C15.37 16.74 15.09 16.99 14.83 17.01C14.25 17.07 13.81 16.64 13.25 16.27C12.37 15.69 11.87 15.33 11.02 14.77C10.03 14.12 10.67 13.76 11.24 13.18C11.39 13.03 13.95 10.7 14 10.49C14.0069 10.4582 14.006 10.4252 13.9973 10.3938C13.9886 10.3624 13.9724 10.3337 13.95 10.31C13.89 10.26 13.81 10.28 13.74 10.29C13.65 10.31 12.25 11.24 9.52 13.08C9.12 13.35 8.76 13.49 8.44 13.48C8.08 13.47 7.4 13.28 6.89 13.11C6.26 12.91 5.77 12.8 5.81 12.45C5.83 12.27 6.08 12.09 6.55 11.9C9.47 10.63 11.41 9.79 12.38 9.39C15.16 8.23 15.73 8.03 16.11 8.03C16.19 8.03 16.38 8.05 16.5 8.15C16.6 8.23 16.63 8.34 16.64 8.42C16.63 8.48 16.65 8.66 16.64 8.8Z"></path></svg>Канал</a><a href="https://t.me/+pu9vWKWAy6EwNjQ6" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 bg-bg-2 border-2 border-border rounded-xl text-text-0 font-semibold transition-base hover:bg-bg-3 hover:border-accent-1 hover:shadow-lg hover:shadow-accent-1/30 hover:-translate-y-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12.75C13.63 12.75 15.07 13.14 16.24 13.65C17.32 14.13 18 15.21 18 16.38V17C18 17.55 17.55 18 17 18H7C6.45 18 6 17.55 6 17V16.39C6 15.21 6.68 14.13 7.76 13.66C8.93 13.14 10.37 12.75 12 12.75ZM4 13C5.1 13 6 12.1 6 11C6 9.9 5.1 9 4 9C2.9 9 2 9.9 2 11C2 12.1 2.9 13 4 13ZM5.13 14.1C4.76 14.04 4.39 14 4 14C3.01 14 2.07 14.21 1.22 14.58C0.48 14.9 0 15.62 0 16.43V17C0 17.55 0.45 18 1 18H4.5V16.39C4.5 15.56 4.73 14.78 5.13 14.1ZM20 13C21.1 13 22 12.1 22 11C22 9.9 21.1 9 20 9C18.9 9 18 9.9 18 11C18 12.1 18.9 13 20 13ZM24 16.43C24 15.62 23.52 14.9 22.78 14.58C21.93 14.21 20.99 14 20 14C19.61 14 19.24 14.04 18.87 14.1C19.27 14.78 19.5 15.56 19.5 16.39V18H23C23.55 18 24 17.55 24 17V16.43ZM12 6C13.66 6 15 7.34 15 9C15 10.66 13.66 12 12 12C10.34 12 9 10.66 9 9C9 7.34 10.34 6 12 6Z"></path></svg>Форум</a></div></div></section><section class="max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8 py-12"><div class="mb-8"><div class="flex flex-wrap gap-2 sm:gap-3"><button class="px-4 sm:px-6 py-2 rounded-full font-medium transition-base whitespace-nowrap text-sm sm:text-base bg-bg-2 text-text-2 border border-border hover:bg-bg-3 hover:border-border-hover hover:text-text-0">Спонсоры</button><button class="px-4 sm:px-6 py-2 rounded-full font-medium transition-base whitespace-nowrap text-sm sm:text-base bg-gradient-accent text-white shadow-lg">Медийки</button><button class="px-4 sm:px-6 py-2 rounded-full font-medium transition-base whitespace-nowrap text-sm sm:text-base bg-bg-2 text-text-2 border border-border hover:bg-bg-3 hover:border-border-hover hover:text-text-0">Фейм</button><button class="px-4 sm:px-6 py-2 rounded-full font-medium transition-base whitespace-nowrap text-sm sm:text-base bg-bg-2 text-text-2 border border-border hover:bg-bg-3 hover:border-border-hover hover:text-text-0">Средний</button><button class="px-4 sm:px-6 py-2 rounded-full font-medium transition-base whitespace-nowrap text-sm sm:text-base bg-bg-2 text-text-2 border border-border hover:bg-bg-3 hover:border-border-hover hover:text-text-0">Малый</button><button class="px-4 sm:px-6 py-2 rounded-full font-medium transition-base whitespace-nowrap text-sm sm:text-base bg-bg-2 text-text-2 border border-border hover:bg-bg-3 hover:border-border-hover hover:text-text-0">Кодеры</button><button class="px-4 sm:px-6 py-2 rounded-full font-medium transition-base whitespace-nowrap text-sm sm:text-base bg-bg-2 text-text-2 border border-border hover:bg-bg-3 hover:border-border-hover hover:text-text-0">Товары</button><button class="px-4 sm:px-6 py-2 rounded-full font-medium transition-base whitespace-nowrap text-sm sm:text-base bg-bg-2 text-text-2 border border-border hover:bg-bg-3 hover:border-border-hover hover:text-text-0">Каналы</button><button class="px-4 sm:px-6 py-2 rounded-full font-medium transition-base whitespace-nowrap text-sm sm:text-base bg-bg-2 text-text-2 border border-border hover:bg-bg-3 hover:border-border-hover hover:text-text-0">Скам</button><button class="px-4 sm:px-6 py-2 rounded-full font-medium transition-base whitespace-nowrap text-sm sm:text-base bg-bg-2 text-text-2 border border-border hover:bg-bg-3 hover:border-border-hover hover:text-text-0">Дизайнеры</button><button class="px-4 sm:px-6 py-2 rounded-full font-medium transition-base whitespace-nowrap text-sm sm:text-base bg-bg-2 text-text-2 border border-border hover:bg-bg-3 hover:border-border-hover hover:text-text-0">Эдиторы</button></div></div><h2 class="text-3xl sm:text-4xl font-heading font-bold text-text-0 mb-8">Медийки</h2><div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 sm:gap-4 lg:gap-6"><div class="card-hover cursor-pointer overflow-hidden animate-fade-in"><div class="relative aspect-square overflow-hidden rounded-lg mb-4"><img src="./Fame TG_files/7_1777557154_IMG_1795.jpeg" alt="Дружелюбный" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110" loading="lazy"><div class="absolute top-2 right-2 flex flex-col gap-1"><div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></div><div class="w-8 h-8 bg-yellow-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M16 9V4h1c.55 0 1-.45 1-1s-.45-1-1-1H7c-.55 0-1 .45-1 1s.45 1 1 1h1v5c0 1.66-1.34 3-3 3v2h5.97v7l1 1 1-1v-7H19v-2c-1.66 0-3-1.34-3-3z"></path></svg></div></div><div class="absolute top-2 left-2 flex flex-col gap-1"></div></div><div class="space-y-2"><h3 class="text-lg font-bold text-text-0 truncate">Дружелюбный</h3><div class="flex gap-1 flex-wrap"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-400">Медийка</span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-green-500/20 text-green-400 text-xs flex items-center gap-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-yellow-500/20 text-yellow-400 text-xs flex items-center gap-1"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M16 9V4h1c.55 0 1-.45 1-1s-.45-1-1-1H7c-.55 0-1 .45-1 1s.45 1 1 1h1v5c0 1.66-1.34 3-3 3v2h5.97v7l1 1 1-1v-7H19v-2c-1.66 0-3-1.34-3-3z"></path></svg></span></div><p class="text-sm text-text-2 line-clamp-3">Дружелюбный 
-начал путь в конце 2023 под ликой Высоцкий. Был обычным текстовиком, но в середине 2024 обучился OSINT. Имеет популярные проекты как 
-D...</p><div class="flex items-center gap-2 pt-2"><span class="text-sm text-text-2">👍 4</span><span class="text-sm text-text-2">👎 6</span></div></div></div><div class="card-hover cursor-pointer overflow-hidden animate-fade-in"><div class="relative aspect-square overflow-hidden rounded-lg mb-4"><img src="./Fame TG_files/tree-2976739_1280.jpg" alt="Онегин" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110" loading="lazy"><div class="absolute top-2 right-2 flex flex-col gap-1"><div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></div><div class="w-8 h-8 bg-yellow-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M16 9V4h1c.55 0 1-.45 1-1s-.45-1-1-1H7c-.55 0-1 .45-1 1s.45 1 1 1h1v5c0 1.66-1.34 3-3 3v2h5.97v7l1 1 1-1v-7H19v-2c-1.66 0-3-1.34-3-3z"></path></svg></div></div><div class="absolute top-2 left-2 flex flex-col gap-1"></div></div><div class="space-y-2"><h3 class="text-lg font-bold text-text-0 truncate">Онегин</h3><div class="flex gap-1 flex-wrap"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-400">Медийка</span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-green-500/20 text-green-400 text-xs flex items-center gap-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-yellow-500/20 text-yellow-400 text-xs flex items-center gap-1"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M16 9V4h1c.55 0 1-.45 1-1s-.45-1-1-1H7c-.55 0-1 .45-1 1s.45 1 1 1h1v5c0 1.66-1.34 3-3 3v2h5.97v7l1 1 1-1v-7H19v-2c-1.66 0-3-1.34-3-3z"></path></svg></span></div><p class="text-sm text-text-2 line-clamp-3">Онегин - пришел в комьюнити в 2021 году, первую популярность набрал ближе к началу 2023, после ушел на небольшой перерыв, и недавно вернулся. Самый ус...</p><div class="flex items-center gap-2 pt-2"><span class="text-sm text-text-2">👍 16</span><span class="text-sm text-text-2">👎 23</span></div></div></div><div class="card-hover cursor-pointer overflow-hidden animate-fade-in"><div class="relative aspect-square overflow-hidden rounded-lg mb-4"><img src="./Fame TG_files/268_1764712702_IMG_3165.jpeg" alt="#снялцепи" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110" loading="lazy"><div class="absolute top-2 right-2 flex flex-col gap-1"></div><div class="absolute top-2 left-2 flex flex-col gap-1"></div></div><div class="space-y-2"><h3 class="text-lg font-bold text-text-0 truncate">#снялцепи</h3><div class="flex gap-1 flex-wrap"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-400">Медийка</span></div><p class="text-sm text-text-2 line-clamp-3">#снялцепи - даная личность появилась в 24, набрал популярность благодаря пастам и сносам , владелец проекта #снялцепи и админ Loxssy, кенты  -loxssy  ...</p><div class="flex items-center gap-2 pt-2"><span class="text-sm text-text-2">👍 5</span><span class="text-sm text-text-2">👎 43</span></div></div></div><div class="card-hover cursor-pointer overflow-hidden animate-fade-in"><div class="relative aspect-square overflow-hidden rounded-lg mb-4"><img src="./Fame TG_files/487_1767906539__.jpg" alt="KOMAPOBB" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110" loading="lazy"><div class="absolute top-2 right-2 flex flex-col gap-1"><div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></div></div><div class="absolute top-2 left-2 flex flex-col gap-1"></div></div><div class="space-y-2"><h3 class="text-lg font-bold text-text-0 truncate">KOMAPOBB</h3><div class="flex gap-1 flex-wrap"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-400">Медийка</span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-green-500/20 text-green-400 text-xs flex items-center gap-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></span></div><p class="text-sm text-text-2 line-clamp-3">Личность появилась в телеграм-комьюнити в 2022 году, набрав первый ажиотаж среди доксеров ближе к лету 23 года. 
-Сделав достаточно, что бы оставить сл...</p><div class="flex items-center gap-2 pt-2"><span class="text-sm text-text-2">👍 9</span><span class="text-sm text-text-2">👎 6</span></div></div></div><div class="card-hover cursor-pointer overflow-hidden animate-fade-in"><div class="relative aspect-square overflow-hidden rounded-lg mb-4"><img src="./Fame TG_files/257_1764708107_903.jpg" alt="PalachPro" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110" loading="lazy"><div class="absolute top-2 right-2 flex flex-col gap-1"><div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></div></div><div class="absolute top-2 left-2 flex flex-col gap-1"></div></div><div class="space-y-2"><h3 class="text-lg font-bold text-text-0 truncate">PalachPro</h3><div class="flex gap-1 flex-wrap"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-400">Медийка</span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-green-500/20 text-green-400 text-xs flex items-center gap-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></span></div><p class="text-sm text-text-2 line-clamp-3">Пророссийский хакер (киберфайтер), известный атаками на западные и украинские цели в контексте войны в Украине. Он проводил DDoS-атаки (на сайты Kongs...</p><div class="flex items-center gap-2 pt-2"><span class="text-sm text-text-2">👍 18</span><span class="text-sm text-text-2">👎 8</span></div></div></div><div class="card-hover cursor-pointer overflow-hidden animate-fade-in"><div class="relative aspect-square overflow-hidden rounded-lg mb-4"><img src="./Fame TG_files/uAYfujR.jpg" alt="Semerk!n" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110" loading="lazy"><div class="absolute top-2 right-2 flex flex-col gap-1"><div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></div></div><div class="absolute top-2 left-2 flex flex-col gap-1"></div></div><div class="space-y-2"><h3 class="text-lg font-bold text-text-0 truncate">Semerk!n</h3><div class="flex gap-1 flex-wrap"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-400">Медийка</span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-green-500/20 text-green-400 text-xs flex items-center gap-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></span><div class="inline-flex items-center gap-1 px-2 py-1 rounded-full border text-xs font-medium bg-pink-500/20 text-pink-400 border-pink-500/30 "><svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"></path></svg><span>тиктокер</span></div></div><p class="text-sm text-text-2 line-clamp-3">semerk!n - Также известен как "Семеркин". Появился в комьюнити ВКонтакте в 2020 году. Создатель проекта "Правда о км". Приобрел популярность благодаря...</p><div class="flex items-center gap-2 pt-2"><span class="text-sm text-text-2">👍 32</span><span class="text-sm text-text-2">👎 19</span></div></div></div><div class="card-hover cursor-pointer overflow-hidden animate-fade-in"><div class="relative aspect-square overflow-hidden rounded-lg mb-4"><img src="./Fame TG_files/photo-2025-10-23-14-14-10.jpg" alt="Shazam" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110" loading="lazy"><div class="absolute top-2 right-2 flex flex-col gap-1"><div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></div></div><div class="absolute top-2 left-2 flex flex-col gap-1"></div></div><div class="space-y-2"><h3 class="text-lg font-bold text-text-0 truncate">Shazam</h3><div class="flex gap-1 flex-wrap"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-400">Медийка</span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-green-500/20 text-green-400 text-xs flex items-center gap-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></span></div><p class="text-sm text-text-2 line-clamp-3">Shazam | @like2q — вошёл в комьюнити летом 2021 года. Не придерживается конкретной касты, позиционирует себя как каратель — наказывает тех, кто ему не...</p><div class="flex items-center gap-2 pt-2"><span class="text-sm text-text-2">👍 12</span><span class="text-sm text-text-2">👎 29</span></div></div></div><div class="card-hover cursor-pointer overflow-hidden animate-fade-in"><div class="relative aspect-square overflow-hidden rounded-lg mb-4"><img src="./Fame TG_files/photo-2025-11-06-01-11-26.jpg" alt="cwex" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110" loading="lazy"><div class="absolute top-2 right-2 flex flex-col gap-1"><div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></div></div><div class="absolute top-2 left-2 flex flex-col gap-1"></div></div><div class="space-y-2"><h3 class="text-lg font-bold text-text-0 truncate">cwex</h3><div class="flex gap-1 flex-wrap"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-400">Медийка</span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-green-500/20 text-green-400 text-xs flex items-center gap-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></span><div class="inline-flex items-center gap-1 px-2 py-1 rounded-full border text-xs font-medium bg-pink-500/20 text-pink-400 border-pink-500/30 "><svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"></path></svg><span>тиктокер</span></div></div><p class="text-sm text-text-2 line-clamp-3">пришел в 24 в км. Набрал фейм за счет тт ,и проекта «cwex триплекс» (12к). Имею абсолютную узнаваемость</p><div class="flex items-center gap-2 pt-2"><span class="text-sm text-text-2">👍 10</span><span class="text-sm text-text-2">👎 36</span></div></div></div><div class="card-hover cursor-pointer overflow-hidden animate-fade-in"><div class="relative aspect-square overflow-hidden rounded-lg mb-4"><img src="./Fame TG_files/IMG-20250606-032356-734.jpg" alt="loxssy" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110" loading="lazy"><div class="absolute top-2 right-2 flex flex-col gap-1"></div><div class="absolute top-2 left-2 flex flex-col gap-1"></div></div><div class="space-y-2"><h3 class="text-lg font-bold text-text-0 truncate">loxssy</h3><div class="flex gap-1 flex-wrap"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-400">Медийка</span></div><p class="text-sm text-text-2 line-clamp-3">Локси - даная личность появилась в 24, набрал популярность благодаря поджогам и сносам , владелец проекта Loxssy и админ СнялцепиКенты - снялцепи , ти...</p><div class="flex items-center gap-2 pt-2"><span class="text-sm text-text-2">👍 5</span><span class="text-sm text-text-2">👎 42</span></div></div></div><div class="card-hover cursor-pointer overflow-hidden animate-fade-in"><div class="relative aspect-square overflow-hidden rounded-lg mb-4"><img src="./Fame TG_files/3_1764794485_video.gif" alt="ВИЛОН" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110" loading="lazy"><div class="absolute top-2 right-2 flex flex-col gap-1"></div><div class="absolute top-2 left-2 flex flex-col gap-1"></div></div><div class="space-y-2"><h3 class="text-lg font-bold text-text-0 truncate">ВИЛОН</h3><div class="flex gap-1 flex-wrap"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-400">Медийка</span></div><p class="text-sm text-text-2 line-clamp-3">вилон - личность которая зародилась в социальной платформе "ВКонтакте", позже перешла в социальную сеть "Telegram"
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  min-height:100vh;
+  font-family:Arial,sans-serif;
+  color:white;
+  background:
+    radial-gradient(circle at 12% -10%, rgba(34,197,94,.42), transparent 27%),
+    radial-gradient(circle at 92% 0%, rgba(56,189,248,.35), transparent 28%),
+    radial-gradient(circle at 55% 110%, rgba(167,139,250,.25), transparent 35%),
+    linear-gradient(145deg,#020617,#0f172a 50%,#111827);
+  overflow-x:hidden;
+}
+body:before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  background:
+    linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size:46px 46px;
+  mask-image:linear-gradient(to bottom,rgba(0,0,0,.65),transparent 75%);
+}
+.app{
+  position:relative;
+  z-index:1;
+  width:min(1180px,calc(100% - 22px));
+  margin:0 auto;
+  padding:14px 0 52px;
+}
+.nav{
+  position:sticky;
+  top:8px;
+  z-index:50;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  padding:12px;
+  border-radius:30px;
+  background:rgba(2,6,23,.72);
+  border:1px solid rgba(255,255,255,.16);
+  backdrop-filter:blur(22px);
+  box-shadow:0 18px 50px rgba(0,0,0,.28);
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  min-width:0;
+}
+.logo{
+  width:52px;
+  height:52px;
+  border-radius:21px;
+  display:grid;
+  place-items:center;
+  font-size:23px;
+  font-weight:1000;
+  background:
+    linear-gradient(135deg,rgba(255,255,255,.25),rgba(255,255,255,.03)),
+    conic-gradient(from 180deg,var(--green),var(--blue),var(--purple),var(--orange),var(--green));
+  box-shadow:0 15px 28px rgba(34,197,94,.28);
+}
+.brand h1{
+  margin:0;
+  font-size:20px;
+  line-height:1;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.brand p{
+  margin:5px 0 0;
+  color:#cbd5e1;
+  font-size:13px;
+}
+.admin-btn{
+  border:0;
+  border-radius:19px;
+  padding:14px 17px;
+  cursor:pointer;
+  font-weight:1000;
+  color:#052e16;
+  background:linear-gradient(135deg,#dcfce7,#22c55e);
+  box-shadow:0 14px 28px rgba(34,197,94,.26);
+}
 
-вилон имеет профессиональный опы...</p><div class="flex items-center gap-2 pt-2"><span class="text-sm text-text-2">👍 3</span><span class="text-sm text-text-2">👎 15</span></div></div></div><div class="card-hover cursor-pointer overflow-hidden animate-fade-in"><div class="relative aspect-square overflow-hidden rounded-lg mb-4"><img src="./Fame TG_files/personality_1773842548_images.jpg" alt="Мефи" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110" loading="lazy"><div class="absolute top-2 right-2 flex flex-col gap-1"><div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></div></div><div class="absolute top-2 left-2 flex flex-col gap-1"></div></div><div class="space-y-2"><h3 class="text-lg font-bold text-text-0 truncate">Мефи</h3><div class="flex gap-1 flex-wrap"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-400">Медийка</span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-green-500/20 text-green-400 text-xs flex items-center gap-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></span><div class="inline-flex items-center gap-1 px-2 py-1 rounded-full border text-xs font-medium bg-red-500/20 text-red-400 border-red-500/30 "><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12,2C17.53,2 22,6.47 22,12C22,17.53 17.53,22 12,22C6.47,22 2,17.53 2,12C2,6.47 6.47,2 12,2M15.59,7L12,10.59L8.41,7L7,8.41L10.59,12L7,15.59L8.41,17L12,13.41L15.59,17L17,15.59L13.41,12L17,8.41L15.59,7Z"></path></svg><span>не в км</span></div></div><p class="text-sm text-text-2 line-clamp-3">Кто такой &lt;MEFI&gt; (@fuckmefi)? Сегодня мы поговорим о знаковой личности СНГ-комьюнити — Мефи. В сообщество он зашел еще в 2021 году, однако широкую изв...</p><div class="flex items-center gap-2 pt-2"><span class="text-sm text-text-2">👍 28</span><span class="text-sm text-text-2">👎 17</span></div></div></div><div class="card-hover cursor-pointer overflow-hidden animate-fade-in"><div class="relative aspect-square overflow-hidden rounded-lg mb-4"><img src="./Fame TG_files/igJdY7v.jpg" alt="Плакса" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110" loading="lazy"><div class="absolute top-2 right-2 flex flex-col gap-1"><div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></div></div><div class="absolute top-2 left-2 flex flex-col gap-1"><div class="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"></path></svg></div></div></div><div class="space-y-2"><h3 class="text-lg font-bold text-text-0 truncate">Плакса</h3><div class="flex gap-1 flex-wrap"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-400">Медийка</span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-green-500/20 text-green-400 text-xs flex items-center gap-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-red-500/20 text-red-400 text-xs flex items-center gap-1"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"></path></svg></span></div><p class="text-sm text-text-2 line-clamp-3">плакса - влиятельный человек в км, владелец больших проектов, таких как anonymous kids @godplak, полиция троллинга @police_troll, также плакса имеет с...</p><div class="flex items-center gap-2 pt-2"><span class="text-sm text-text-2">👍 28</span><span class="text-sm text-text-2">👎 18</span></div></div></div><div class="card-hover cursor-pointer overflow-hidden animate-fade-in"><div class="relative aspect-square overflow-hidden rounded-lg mb-4"><img src="./Fame TG_files/rF7MCo9.jpg" alt="Тихо" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110" loading="lazy"><div class="absolute top-2 right-2 flex flex-col gap-1"><div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></div></div><div class="absolute top-2 left-2 flex flex-col gap-1"><div class="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"></path></svg></div></div></div><div class="space-y-2"><h3 class="text-lg font-bold text-text-0 truncate">Тихо</h3><div class="flex gap-1 flex-wrap"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-400">Медийка</span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-green-500/20 text-green-400 text-xs flex items-center gap-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path></svg></span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-red-500/20 text-red-400 text-xs flex items-center gap-1"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"></path></svg></span><div class="inline-flex items-center gap-1 px-2 py-1 rounded-full border text-xs font-medium bg-pink-500/20 text-pink-400 border-pink-500/30 "><svg width="16" height="16" viewBox="0 0 448 512" fill="currentColor"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"></path></svg><span>тиктокер</span></div></div><p class="text-sm text-text-2 line-clamp-3">Тихо - Известен под ником "Тихо". В комьюнити с 23 года (изначально во ВКонтакте). Основатель проекта "Позорники Телеграма о км". Имеет репутацию спок...</p><div class="flex items-center gap-2 pt-2"><span class="text-sm text-text-2">👍 7</span><span class="text-sm text-text-2">👎 36</span></div></div></div><div class="card-hover cursor-pointer overflow-hidden animate-fade-in"><div class="relative aspect-square overflow-hidden rounded-lg mb-4"><img src="./Fame TG_files/hq720.jpg" alt="чапаев" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110" loading="lazy"><div class="absolute top-2 right-2 flex flex-col gap-1"></div><div class="absolute top-2 left-2 flex flex-col gap-1"><div class="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center text-white font-bold shadow-lg"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"></path></svg></div></div></div><div class="space-y-2"><h3 class="text-lg font-bold text-text-0 truncate">чапаев</h3><div class="flex gap-1 flex-wrap"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-400">Медийка</span><span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-red-500/20 text-red-400 text-xs flex items-center gap-1"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"></path></svg></span></div><p class="text-sm text-text-2 line-clamp-3">Кто такой &lt;ЧАПАЕВ&gt; (@chapaevv)? Сегодня мы обсудим одну из самых противоречивых, но узнаваемых фигур СНГ-комьюнити — Чапаев. Он появился в сообществе ...</p><div class="flex items-center gap-2 pt-2"><span class="text-sm text-text-2">👍 8</span><span class="text-sm text-text-2">👎 23</span></div></div></div></div></section></div></div><div class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 max-w-md w-full pointer-events-none"></div></div>
+.hero{
+  margin-top:22px;
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:18px;
+}
+.hero-main{
+  min-height:430px;
+  position:relative;
+  overflow:hidden;
+  padding:34px;
+  border-radius:44px;
+  border:1px solid rgba(255,255,255,.16);
+  background:
+    linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.055));
+  backdrop-filter:blur(24px);
+  box-shadow:var(--shadow);
+}
+.hero-main:after{
+  content:"";
+  position:absolute;
+  right:-130px;
+  bottom:-135px;
+  width:385px;
+  height:385px;
+  border-radius:999px;
+  background:
+    radial-gradient(circle at 32% 30%,rgba(255,255,255,.55),transparent 15%),
+    conic-gradient(from 145deg,rgba(34,197,94,.95),rgba(56,189,248,.82),rgba(167,139,250,.72),rgba(251,146,60,.82),rgba(34,197,94,.95));
+  filter:saturate(1.1);
+}
+.badge{
+  position:relative;
+  z-index:2;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:9px 13px;
+  border-radius:999px;
+  background:rgba(34,197,94,.16);
+  border:1px solid rgba(134,239,172,.38);
+  color:#dcfce7;
+  font-size:13px;
+  font-weight:1000;
+}
+.hero-main h2{
+  position:relative;
+  z-index:2;
+  margin:18px 0 14px;
+  max-width:760px;
+  font-size:clamp(44px,7vw,88px);
+  line-height:.84;
+  letter-spacing:-4px;
+}
+.hero-main p{
+  position:relative;
+  z-index:2;
+  max-width:620px;
+  margin:0;
+  color:#dbeafe;
+  font-size:17px;
+  line-height:1.62;
+}
+.hero-actions{
+  position:relative;
+  z-index:2;
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:24px;
+}
+.hero-action{
+  border:0;
+  border-radius:18px;
+  padding:14px 16px;
+  font-weight:1000;
+  cursor:pointer;
+  background:white;
+  color:var(--text);
+}
+.hero-action.dark{
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.18);
+  color:white;
+}
+.side{
+  display:grid;
+  gap:18px;
+}
+.side-card{
+  border-radius:38px;
+  padding:24px;
+  border:1px solid rgba(255,255,255,.16);
+  background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.055));
+  backdrop-filter:blur(24px);
+  box-shadow:var(--shadow);
+}
+.side-card h3{
+  margin:0 0 8px;
+  font-size:28px;
+  letter-spacing:-.8px;
+}
+.side-card p{
+  margin:0;
+  color:#cbd5e1;
+  line-height:1.5;
+}
+.mini-stats{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-top:16px;
+}
+.stat{
+  padding:16px;
+  border-radius:25px;
+  background:rgba(255,255,255,.11);
+  border:1px solid rgba(255,255,255,.13);
+}
+.stat b{display:block;font-size:30px;line-height:1}
+.stat span{display:block;margin-top:6px;color:#cbd5e1;font-size:13px}
 
+.dashboard{
+  margin-top:20px;
+  padding:18px;
+  border-radius:44px;
+  color:var(--text);
+  background:rgba(255,255,255,.95);
+  border:1px solid rgba(255,255,255,.62);
+  box-shadow:var(--shadow);
+}
+.dash-head{
+  padding:8px 8px 18px;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:14px;
+}
+.dash-head h2{
+  margin:0;
+  font-size:clamp(32px,4vw,48px);
+  line-height:.95;
+  letter-spacing:-1.8px;
+}
+.dash-head p{
+  margin:7px 0 0;
+  color:var(--muted);
+}
+.dash-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:11px 14px;
+  border-radius:999px;
+  background:#ecfdf5;
+  color:#166534;
+  font-weight:1000;
+  font-size:13px;
+  white-space:nowrap;
+}
+.profiles{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+.profile{
+  overflow:hidden;
+  border-radius:36px;
+  border:1px solid var(--line);
+  background:#fff;
+  box-shadow:var(--cardshadow);
+}
+.profile-cover{
+  min-height:142px;
+  padding:20px;
+  position:relative;
+  overflow:hidden;
+  color:white;
+  background:
+    radial-gradient(circle at 85% 20%,rgba(255,255,255,.34),transparent 18%),
+    linear-gradient(135deg,#0f172a,#1e293b 48%,#22c55e);
+}
+.profile.valera .profile-cover{
+  background:
+    radial-gradient(circle at 85% 20%,rgba(255,255,255,.34),transparent 18%),
+    linear-gradient(135deg,#7c2d12,#fb923c 45%,#8b5cf6);
+}
+.profile-cover:after{
+  content:"";
+  position:absolute;
+  width:170px;
+  height:170px;
+  border-radius:50%;
+  right:-50px;
+  bottom:-75px;
+  background:rgba(255,255,255,.16);
+}
+.profile-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  position:relative;
+  z-index:2;
+}
+.person{
+  display:flex;
+  align-items:center;
+  gap:13px;
+}
+.avatar{
+  width:64px;
+  height:64px;
+  border-radius:25px;
+  display:grid;
+  place-items:center;
+  font-size:26px;
+  font-weight:1000;
+  background:rgba(255,255,255,.18);
+  border:1px solid rgba(255,255,255,.25);
+  backdrop-filter:blur(10px);
+}
+.person h3{
+  margin:0;
+  font-size:29px;
+  letter-spacing:-.9px;
+}
+.person small{
+  color:#e2e8f0;
+  font-weight:800;
+}
+.live{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  padding:9px 11px;
+  border-radius:999px;
+  background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.20);
+  font-size:12px;
+  font-weight:1000;
+}
+.live:before{
+  content:"";
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:#86efac;
+  box-shadow:0 0 0 5px rgba(134,239,172,.15);
+}
+.profile-body{
+  padding:16px;
+  display:grid;
+  gap:14px;
+}
+.plan-card{
+  padding:16px;
+  border-radius:28px;
+  background:linear-gradient(180deg,#ffffff,#f8fafc);
+  border:1px solid var(--line);
+}
+.plan-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  margin-bottom:12px;
+}
+.plan-title{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.icon{
+  width:42px;
+  height:42px;
+  border-radius:16px;
+  display:grid;
+  place-items:center;
+  font-size:20px;
+  background:#ecfdf5;
+}
+.icon.sport{background:#eff6ff}
+.plan-head h4{
+  margin:0;
+  font-size:22px;
+  letter-spacing:-.4px;
+}
+.tag{
+  padding:8px 10px;
+  border-radius:999px;
+  background:#f1f5f9;
+  color:#475569;
+  font-size:12px;
+  font-weight:1000;
+}
+.content{
+  min-height:150px;
+  padding:17px;
+  border-radius:23px;
+  background:#f8fafc;
+  border:1px dashed #cbd5e1;
+  white-space:pre-wrap;
+  line-height:1.68;
+  font-size:16px;
+}
+.empty{
+  color:var(--muted);
+  font-style:italic;
+}
+.updated{
+  margin-top:11px;
+  display:inline-block;
+  padding:9px 12px;
+  border-radius:999px;
+  background:#f1f5f9;
+  color:#475569;
+  font-size:13px;
+  font-weight:900;
+}
 
-</body></html>
+.modal-bg{
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:80;
+  background:rgba(2,6,23,.82);
+  backdrop-filter:blur(10px);
+  overflow:auto;
+  padding:16px;
+}
+.modal{
+  max-width:980px;
+  margin:18px auto;
+  background:white;
+  color:var(--text);
+  border-radius:38px;
+  padding:20px;
+  box-shadow:0 40px 120px rgba(0,0,0,.48);
+  animation:pop .18s ease-out;
+}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.modal-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  padding:6px 6px 17px;
+  margin-bottom:17px;
+  border-bottom:1px solid var(--line);
+}
+.modal-head h2{
+  margin:0;
+  font-size:30px;
+  letter-spacing:-1.2px;
+}
+.close{
+  border:0;
+  border-radius:17px;
+  padding:12px 15px;
+  cursor:pointer;
+  background:#fee2e2;
+  color:#991b1b;
+  font-weight:1000;
+}
+input,textarea{
+  width:100%;
+  border:1px solid #cbd5e1;
+  border-radius:22px;
+  padding:15px;
+  font-size:16px;
+  margin:8px 0 15px;
+  font-family:Arial,sans-serif;
+  outline:none;
+  background:#f8fafc;
+}
+input:focus,textarea:focus{
+  border-color:var(--green);
+  background:white;
+  box-shadow:0 0 0 5px rgba(34,197,94,.13);
+}
+textarea{
+  min-height:145px;
+  resize:vertical;
+}
+label{font-weight:1000}
+.form-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+}
+.save{
+  width:100%;
+  border:0;
+  border-radius:22px;
+  padding:17px;
+  cursor:pointer;
+  color:white;
+  font-size:16px;
+  font-weight:1000;
+  background:linear-gradient(135deg,#16a34a,#22c55e);
+  box-shadow:0 18px 32px rgba(34,197,94,.26);
+}
+.login-save{
+  background:linear-gradient(135deg,#0f172a,#334155);
+  box-shadow:0 18px 32px rgba(15,23,42,.20);
+}
+.error{
+  display:none;
+  color:#dc2626;
+  font-weight:1000;
+  margin-top:8px;
+}
+.hidden{display:none}
+
+@media(max-width:900px){
+  .app{width:min(100% - 18px,1180px);padding-top:9px}
+  .nav{border-radius:24px}
+  .logo{width:44px;height:44px;border-radius:17px;font-size:19px}
+  .brand h1{font-size:16px}
+  .brand p{display:none}
+  .admin-btn{padding:11px 12px;font-size:13px}
+  .hero{grid-template-columns:1fr}
+  .hero-main{min-height:365px;padding:23px;border-radius:34px}
+  .hero-main h2{font-size:52px;letter-spacing:-2.4px}
+  .hero-main:after{width:285px;height:285px;right:-115px;bottom:-120px}
+  .mini-stats{grid-template-columns:1fr 1fr}
+  .dash-head{display:block}
+  .dash-pill{margin-top:12px}
+  .dashboard{border-radius:34px;padding:13px}
+  .profiles{grid-template-columns:1fr;gap:16px}
+  .profile{border-radius:31px}
+  .profile-cover{min-height:132px}
+  .person h3{font-size:27px}
+  .live{display:none}
+  .form-grid{grid-template-columns:1fr}
+  .modal{border-radius:29px;padding:15px}
+  .modal-head h2{font-size:26px}
+}
+</style>
+</head>
+
+<body>
+<div class="app">
+  <header class="nav">
+    <div class="brand">
+      <div class="logo">R</div>
+      <div>
+        <h1>Racion App</h1>
+        <p>Private fitness dashboard</p>
+      </div>
+    </div>
+    <button class="admin-btn" onclick="openAdminLogin()">Админ панель</button>
+  </header>
+
+  <section class="hero">
+    <div class="hero-main">
+      <div class="badge">● Закрытый фитнес-план</div>
+      <h2>Рацион и тренировки как в приложении</h2>
+      <p>Красивый личный дашборд для Альберта и Валеры. Каждый человек — отдельный профиль, внутри рацион и тренировка.</p>
+      <div class="hero-actions">
+        <button class="hero-action" onclick="document.querySelector('.dashboard').scrollIntoView({behavior:'smooth'})">Открыть план</button>
+        <button class="hero-action dark" onclick="openAdminLogin()">Изменить данные</button>
+      </div>
+    </div>
+
+    <div class="side">
+      <div class="side-card">
+        <h3>Сегодня</h3>
+        <p>Всё собрано в одном месте и выглядит аккуратно на телефоне.</p>
+        <div class="mini-stats">
+          <div class="stat"><b>2</b><span>профиля</span></div>
+          <div class="stat"><b>4</b><span>плана</span></div>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <h3>Cloud</h3>
+        <p>Данные сохраняются в Firebase и обновляются у всех, кто открыл сайт.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="dashboard">
+    <div class="dash-head">
+      <div>
+        <h2>План на сегодня</h2>
+        <p>Два профиля. В каждом — рацион и тренировка.</p>
+      </div>
+      <div class="dash-pill">● Firebase online</div>
+    </div>
+
+    <div class="profiles">
+      <article class="profile">
+        <div class="profile-cover">
+          <div class="profile-top">
+            <div class="person">
+              <div class="avatar">А</div>
+              <div>
+                <h3>Альберт</h3>
+                <small>личный план</small>
+              </div>
+            </div>
+            <div class="live">online</div>
+          </div>
+        </div>
+
+        <div class="profile-body">
+          <div class="plan-card">
+            <div class="plan-head">
+              <div class="plan-title">
+                <div class="icon">🥗</div>
+                <h4>Рацион</h4>
+              </div>
+              <div class="tag">еда</div>
+            </div>
+            <div id="albertRView" class="content empty">Загрузка...</div>
+            <div class="updated" id="updated1">Обновление: пока нет</div>
+          </div>
+
+          <div class="plan-card">
+            <div class="plan-head">
+              <div class="plan-title">
+                <div class="icon sport">💪</div>
+                <h4>Тренировка</h4>
+              </div>
+              <div class="tag">спорт</div>
+            </div>
+            <div id="albertTView" class="content empty">Загрузка...</div>
+            <div class="updated" id="updated3">Обновление: пока нет</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="profile valera">
+        <div class="profile-cover">
+          <div class="profile-top">
+            <div class="person">
+              <div class="avatar">В</div>
+              <div>
+                <h3>Валера</h3>
+                <small>личный план</small>
+              </div>
+            </div>
+            <div class="live">online</div>
+          </div>
+        </div>
+
+        <div class="profile-body">
+          <div class="plan-card">
+            <div class="plan-head">
+              <div class="plan-title">
+                <div class="icon">🥗</div>
+                <h4>Рацион</h4>
+              </div>
+              <div class="tag">еда</div>
+            </div>
+            <div id="valeraRView" class="content empty">Загрузка...</div>
+            <div class="updated" id="updated2">Обновление: пока нет</div>
+          </div>
+
+          <div class="plan-card">
+            <div class="plan-head">
+              <div class="plan-title">
+                <div class="icon sport">💪</div>
+                <h4>Тренировка</h4>
+              </div>
+              <div class="tag">спорт</div>
+            </div>
+            <div id="valeraTView" class="content empty">Загрузка...</div>
+            <div class="updated" id="updated4">Обновление: пока нет</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>
+
+<div id="adminModal" class="modal-bg">
+  <div class="modal">
+    <div class="modal-head">
+      <h2>Админ панель</h2>
+      <button class="close" onclick="closeAdmin()">Закрыть</button>
+    </div>
+
+    <div id="loginPart">
+      <label>Пароль</label>
+      <input id="adminPassword" type="password" placeholder="Введите пароль">
+      <button class="save login-save" onclick="checkAdminPassword()">Войти</button>
+      <div id="passwordError" class="error">Неверный пароль</div>
+    </div>
+
+    <div id="editPart" class="hidden">
+      <div class="form-grid">
+        <div>
+          <label>Рацион Альберта</label>
+          <textarea id="albertRInput" placeholder="Завтрак — ...
+Обед — ...
+Ужин — ..."></textarea>
+        </div>
+        <div>
+          <label>Рацион Валеры</label>
+          <textarea id="valeraRInput" placeholder="Завтрак — ...
+Обед — ...
+Ужин — ..."></textarea>
+        </div>
+        <div>
+          <label>Тренировки Альберта</label>
+          <textarea id="albertTInput" placeholder="Жим — 4x8
+Присед — 4x10"></textarea>
+        </div>
+        <div>
+          <label>Тренировки Валеры</label>
+          <textarea id="valeraTInput" placeholder="Подтягивания — 4 подхода
+Брусья — 4x12"></textarea>
+        </div>
+      </div>
+      <button class="save" onclick="saveData()">Сохранить в Firebase</button>
+    </div>
+  </div>
+</div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+const ADMIN_PASSWORD = "racion2026";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAxcXS4lPP7YR5B_J5H80PEP4FuH38h2_4",
+  authDomain: "racion-private-app.firebaseapp.com",
+  projectId: "racion-private-app",
+  storageBucket: "racion-private-app.firebasestorage.app",
+  messagingSenderId: "706863028129",
+  appId: "1:706863028129:web:9c3002f8f2bbf717cb1de0",
+  measurementId: "G-H10SL073HD"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+const dataRef = doc(db, "racionData", "main");
+
+function setText(id, text) {
+  const el = document.getElementById(id);
+  if (text && text.trim()) {
+    el.textContent = text;
+    el.classList.remove("empty");
+  } else {
+    el.textContent = "Пока ничего не добавлено";
+    el.classList.add("empty");
+  }
+}
+
+function setUpdated(date) {
+  const txt = date ? "Обновление: " + date : "Обновление: пока нет";
+  ["updated1","updated2","updated3","updated4"].forEach(id => {
+    document.getElementById(id).textContent = txt;
+  });
+}
+
+window.openAdminLogin = function() {
+  document.getElementById("adminModal").style.display = "block";
+  document.getElementById("loginPart").classList.remove("hidden");
+  document.getElementById("editPart").classList.add("hidden");
+  document.getElementById("adminPassword").value = "";
+  document.getElementById("passwordError").style.display = "none";
+  setTimeout(() => document.getElementById("adminPassword").focus(), 80);
+};
+
+window.closeAdmin = function() {
+  document.getElementById("adminModal").style.display = "none";
+};
+
+window.checkAdminPassword = function() {
+  if (document.getElementById("adminPassword").value === ADMIN_PASSWORD) {
+    document.getElementById("loginPart").classList.add("hidden");
+    document.getElementById("editPart").classList.remove("hidden");
+  } else {
+    document.getElementById("passwordError").style.display = "block";
+  }
+};
+
+window.saveData = async function() {
+  const data = {
+    albertR: document.getElementById("albertRInput").value,
+    valeraR: document.getElementById("valeraRInput").value,
+    albertT: document.getElementById("albertTInput").value,
+    valeraT: document.getElementById("valeraTInput").value,
+    updatedAt: new Date().toLocaleString("ru-RU", {
+      day: "2-digit",
+      month: "2-digit",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit"
+    })
+  };
+
+  await setDoc(dataRef, data);
+  alert("Сохранено в Firebase");
+  closeAdmin();
+};
+
+onSnapshot(dataRef, (snap) => {
+  const data = snap.exists() ? snap.data() : {};
+
+  setText("albertRView", data.albertR || "");
+  setText("valeraRView", data.valeraR || "");
+  setText("albertTView", data.albertT || "");
+  setText("valeraTView", data.valeraT || "");
+  setUpdated(data.updatedAt || "");
+
+  document.getElementById("albertRInput").value = data.albertR || "";
+  document.getElementById("valeraRInput").value = data.valeraR || "";
+  document.getElementById("albertTInput").value = data.albertT || "";
+  document.getElementById("valeraTInput").value = data.valeraT || "";
+}, (error) => {
+  alert("Ошибка Firebase: " + error.message);
+});
+
+document.addEventListener("keydown", e => {
+  if (e.key === "Enter" && document.activeElement.id === "adminPassword") checkAdminPassword();
+  if (e.key === "Escape") closeAdmin();
+});
+</script>
+</body>
+</html>
